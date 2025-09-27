@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "node": "^24.8.0",
+    "redux": "^4.2.1",
+    "redux-devtools-extension": "^2.13.9"
+  }
+}
